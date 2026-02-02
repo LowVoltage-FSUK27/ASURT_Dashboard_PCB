@@ -1,0 +1,40 @@
+Removed Pin From Net: NetName=3V3 Pin=J11-1
+Removed Pin From Net: NetName=GND Pin=J11-2
+Removed Pin From Net: NetName=MCU_SWDIO Pin=J11-3
+Removed Pin From Net: NetName=MCU_SWCLK Pin=J11-4
+Removed Pin From Net: NetName=MCU_RX Pin=P1-2
+Removed Pin From Net: NetName=MCU_TX Pin=P1-3
+Removed Member From Class: ClassName=PCB2 Member=J11
+Change Component Footprint: Designator=P1 Old Footprint=MOLX-22-27-2041_V New Footprint=JST-B4B-EH-A_V
+Change Component Comment : Designator=P1 Old Comment=22-27-2041 New Comment=B4B-EH-A(LF)(SN)
+Change Managed Component Library Link : Designator=P1 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=08DCED28-BB3F-496D-8FF8-5BF409B0CF77 New ItemGUID=1BF57A89-4327-4AC6-B38A-65308C6CB003 Old RevisionGUID=E88166B0-C660-4FC1-95A6-80E651948E1C New RevisionGUID=4B03BD19-C63F-4AD3-AA19-205A1360D9FF
+Change component parameters: Designator = "P1" ("P1"); Footprint = "MOLX-22-27-2041_V"; UniqueID = "\PPWGJNNT" ("\PPWGJNNT")
+Change component parameters (AddParameter): Name = "Datasheet URL"; Value = "http://www.jst-mfg.com/product/pdf/eng/eEH.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet Version"; Value = "12/2012"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "JST"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer URL"; Value = "http://www.jst.com/home2.html"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "SurfaceMount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "No of Positions"; Value = "4"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package Description"; Value = "Male Header, Pitch 2.5 mm, 1 x 4 Position, Height 6 mm, Tail Length 3.2 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package Reference"; Value = "B4B-EH-A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pitch"; Value = "2.5mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Style/Orientation"; Value = "StraightHeader/Plug"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Termination"; Value = "Crimp"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Type"; Value = "ShroudedHeader"; VariantName = "[No Variations]"
+Added Component: Designator=P2(JST-S4B-XH-A(LF)(SN)_V)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.jst.com/home2.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.jst-mfg.com/product/pdf/eng/eXH.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "DatasheetVersion"; Value = "May-16"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageDescription"; Value = "Male Header, Pitch 2.5 mm, 1 x 4 Position, Height 6.1 mm, Tail Length 3.4 mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "PackageReference"; Value = "S4B-XH-A(LF)(SN)"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=MCU_TX Pin=P1-2
+Added Pin To Net: NetName=MCU_RX Pin=P1-3
+Added Pin To Net: NetName=MCU_SWCLK Pin=P2-1
+Added Pin To Net: NetName=MCU_SWDIO Pin=P2-2
+Added Pin To Net: NetName=GND Pin=P2-3
+Added Pin To Net: NetName=3V3 Pin=P2-4
+Added Member To Class: ClassName=PCB2 Member=Component J9 95501-2641
+Added Member To Class: ClassName=PCB2 Member=Component J10 95501-2641
+Added Member To Class: ClassName=PCB2 Member=Component P2 S4B-XH-A(LF)(SN)

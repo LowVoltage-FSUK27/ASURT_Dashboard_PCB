@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=+5 Pin=P1-1
+Removed Pin From Net: NetName=MCU_TX Pin=P1-2
+Removed Pin From Net: NetName=MCU_RX Pin=P1-3
+Removed Pin From Net: NetName=GND Pin=P1-4
+Added Member To Class: ClassName=PCB2 Member=Component J9 95501-2641

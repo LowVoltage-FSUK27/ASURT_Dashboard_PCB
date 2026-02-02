@@ -1,0 +1,53 @@
+Removed Pin From Net: NetName=GND Pin=D12-1
+Removed Pin From Net: NetName=Net1_1 Pin=D12-3
+Removed Pin From Net: NetName=GND Pin=D13-1
+Removed Pin From Net: NetName=3V3 Pin=D13-3
+Change Component Footprint: Designator=C9 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C10 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C12 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C13 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=D12 Old Footprint=ONSC-SOT-23-3-318-08_V New Footprint=ONSC-SOD-123-2-425-04_V
+Change Component Footprint: Designator=D13 Old Footprint=ONSC-SOT-23-3-318-08_V New Footprint=ONSC-SOD-323-2-477-02_V
+Change Component Comment : Designator=D13 Old Comment=3.9V New Comment=MM3Z4V7ST1G
+Change Component Comment : Designator=D12 Old Comment=6.8V New Comment=MMSZ4691T1G
+Change Managed Component Library Link : Designator=D12 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=00CF827F-A1D7-4AB9-BB7F-43B6187111AD New ItemGUID=D107C424-6709-4F67-B0A8-2AAD10210FC6 Old RevisionGUID=2068EB5F-8EC8-4067-BCED-9277869E6FAA New RevisionGUID=2FD9828C-0AEE-4502-AE82-00C2134327B3
+Change Managed Component Library Link : Designator=D13 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 Old ItemGUID=8435C501-87E7-4068-9E04-8B16FF6438CD New ItemGUID=C072FA63-4194-4BB3-8D60-F904FA0E407A Old RevisionGUID=CD87A5D3-E88F-41B0-9E0F-74A4AC3575AA New RevisionGUID=65CB1234-DE95-4355-8D33-2819C3E69A36
+Change component parameters: Designator = "D12" ("D12"); Footprint = "ONSC-SOT-23-3-318-08_V"; UniqueID = "\ISFBSYFR" ("\ISFBSYFR")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.onsemi.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.onsemi.com/pub_link/Collateral/MMSZ4678T1-D.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.onsemi.com/pub_link/Collateral/425-04.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 9"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "On Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "P Max (W)"; Value = "0.5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "2-Pin SOD, Body 1.6 x 2.69 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SOD-123-2-425-04"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Rev. G, 10/2009"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartNumber"; Value = "MMSZ4691T1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "Pb-Free"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "VZ Typ (V)"; Value = "6.2"; VariantName = "[No Variations]"
+Change component parameters: Designator = "D13" ("D13"); Footprint = "ONSC-SOT-23-3-318-08_V"; UniqueID = "\YAKGMAQU" ("\YAKGMAQU")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "Manufacturer URL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.onsemi.com/"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink2URL"; Value = "http://www.onsemi.cn/pub_link/Collateral/MM3Z2V4ST1-D.PDF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3Description"; Value = "Package Specification"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink3URL"; Value = "http://www.onsemi.com/pub_link/Collateral/477-02.PDF.1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "DatasheetVersion"; Value = "Rev. 21"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "On Semiconductor"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "P Max (W)"; Value = "0.3"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageDescription"; Value = "2-Pin SOD, Body 1.7 x 1.25 mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageReference"; Value = "SOD-323-2-477-02"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PackageVersion"; Value = "Rev. H, 03/2007"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Packing"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "PartNumber"; Value = "MM3Z4V7ST1G"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS"; Value = "Pb-Free"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=Net1_1 Pin=D12-1
+Added Pin To Net: NetName=GND Pin=D12-2
+Added Pin To Net: NetName=3V3 Pin=D13-1
+Added Pin To Net: NetName=GND Pin=D13-2

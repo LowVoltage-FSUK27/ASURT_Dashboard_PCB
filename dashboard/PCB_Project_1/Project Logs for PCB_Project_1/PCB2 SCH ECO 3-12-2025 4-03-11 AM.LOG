@@ -1,0 +1,4 @@
+Add Pin To Net: Pin=U1-31 Old Net=NetU1_31 New Net=MCU_RX
+Change Pin Designator/Name:  Old Designator=J9-1 Old Name=1 New Designator =3 New Name=3
+Change Pin Designator/Name:  Old Designator=J9-3 Old Name=3 New Designator =4 New Name=4
+Change Pin Designator/Name:  Old Designator=J9-4 Old Name=4 New Designator =1 New Name=1

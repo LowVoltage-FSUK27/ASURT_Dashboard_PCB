@@ -1,0 +1,10 @@
+Change Component Designator: OldDesignator=J9 NewDesignator=J20'
+Change Component Designator: OldDesignator=J10 NewDesignator=J21
+Added Pin To Net: NetName=MCU_EX1 Pin=J9-4
+Added Pin To Net: NetName=MCU_EX1 Pin=U1-40
+Added Net: Name=MCU_EX1
+Added Pin To Net: NetName=MCU_EX2 Pin=J9-1
+Added Pin To Net: NetName=MCU_EX2 Pin=U1-41
+Added Net: Name=MCU_EX2
+Added Member To Class: ClassName=PCB2 Member=Component J20' B05B-XASK-1(LF)(SN)
+Added Member To Class: ClassName=PCB2 Member=Component J21 B05B-XASK-1(LF)(SN)

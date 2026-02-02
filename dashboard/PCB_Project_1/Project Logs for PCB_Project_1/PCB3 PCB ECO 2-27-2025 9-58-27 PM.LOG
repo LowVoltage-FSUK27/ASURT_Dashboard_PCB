@@ -1,0 +1,19 @@
+Added Component: Designator=Y(XTAL_ECS-80-18-4XDN)
+Add component (AddParameter): Name = "Digi-Key_Part_Number"; Value = "X1115-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digi-Key_Purchase_URL"; Value = "https://www.digikey.in/product-detail/en/ecs-inc/ECS-80-18-4XDN/X1115-ND/827606?utm_source=snapeda&utm_medium=aggregator&utm_campaign=symbol"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ECS Inc."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ECS-80-18-4XDN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "HC-49/US ECS International"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ECS-80-18-4XDN/ECS%20Inc./view-part/49558/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC10_1 Pin=Y-1
+Added Pin To Net: NetName=MCU_OSC_IN Pin=Y-2
+Change Net Name : Old Net Name=MCU_PA8 New Net Name=MCU_PA9
+Added Pin To Net: NetName=MCU_SCL Pin=J9-2
+Added Pin To Net: NetName=MCU_SCL Pin=U1-42
+Added Net: Name=MCU_SCL
+Added Pin To Net: NetName=MCU_SDA Pin=J9-3
+Added Pin To Net: NetName=MCU_SDA Pin=U1-43
+Added Net: Name=MCU_SDA
+Change Class Name : Old Net Name=Sheet2 New Net Name=PCB2
+Added Member To Class: ClassName=PCB2 Member=Component Y ECS-80-18-4XDN

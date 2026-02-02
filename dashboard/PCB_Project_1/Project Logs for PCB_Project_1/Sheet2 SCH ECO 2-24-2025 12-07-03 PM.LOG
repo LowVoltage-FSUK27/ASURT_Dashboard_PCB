@@ -1,0 +1,5 @@
+Change Component Footprint: Designator=C6 Old Footprint=CAP_0402 New Footprint=FP-GRM15-MFG
+Change Component Footprint: Designator=C7 Old Footprint=CAP_0402 New Footprint=FP-GRM15-MFG
+Change Component Comment: Designator=C7 Old Comment=C0402 New Comment=0.1uF
+Change Pin Designator/Name:  Old Designator=J10-1 Old Name=1 New Designator =2 New Name=2
+Change Pin Designator/Name:  Old Designator=J10-2 Old Name=2 New Designator =1 New Name=1

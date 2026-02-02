@@ -1,0 +1,3 @@
+Remove Pin=J11-3 From Net=MCU_SWDIO
+Remove Pin=J11-4 From Net=MCU_SWCLK
+Remove Pin=J11-5 From Net=MCU_SWO

@@ -1,0 +1,19 @@
+Add Component: Footprint Not Found 520249-2
+Add Component: Footprint Not Found AMPHENOL_66506-066LF
+Add Component: Footprint Not Found 520249-2
+Add Component: Footprint Not Found XTAL_ECS-120-S-5P-TR
+Add Pin To Net: Unknown Pin: Pin J2-1
+Add Pin To Net: Unknown Pin: Pin J2-2
+Add Pin To Net: Unknown Pin: Pin J2-3
+Add Pin To Net: Unknown Pin: Pin J2-4
+Add Pin To Net: Unknown Pin: Pin J4-01
+Add Pin To Net: Unknown Pin: Pin J4-02
+Add Pin To Net: Unknown Pin: Pin J4-04
+Add Pin To Net: Unknown Pin: Pin J4-06
+Add Pin To Net: Unknown Pin: Pin J4-07
+Add Pin To Net: Unknown Pin: Pin Y1-1
+Add Pin To Net: Unknown Pin: Pin Y1-2
+Add Class Member: Failed to add class member : Component J2 520249-2
+Add Class Member: Failed to add class member : Component J4 66506-066LF
+Add Class Member: Failed to add class member : Component J5 520249-2
+Add Class Member: Failed to add class member : Component Y1 ECS-120-S-5P-TR

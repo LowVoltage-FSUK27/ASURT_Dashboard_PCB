@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=+5 Pin=P1-1
+Removed Pin From Net: NetName=MCU_TX Pin=P1-2
+Removed Pin From Net: NetName=MCU_RX Pin=P1-3
+Removed Pin From Net: NetName=GND Pin=P1-4
+Change Component Designator: OldDesignator=J9 NewDesignator=3
+Add Component: Footprint Not Found JST-S4B-XH-A(LF)(SN)_V
+Add Pin To Net: Unknown Pin: Pin samy-1
+Add Pin To Net: Unknown Pin: Pin samy-2
+Add Pin To Net: Unknown Pin: Pin samy-3
+Add Pin To Net: Unknown Pin: Pin samy-4
+Add Class Member: Failed to add class member : Component samy S4B-XH-A(LF)(SN)

@@ -1,0 +1,2 @@
+Remove Pin=J21-1 From Net=MCU_PB12
+Remove Pin=U1-25 From Net=MCU_PB12

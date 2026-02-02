@@ -1,0 +1,2 @@
+Remove Pin=samy-2 From Net=MCU_RX
+Remove Pin=samy-3 From Net=MCU_TX

@@ -1,0 +1,77 @@
+Removed Pin From Net: NetName=3V3 Pin=C5-1
+Removed Pin From Net: NetName=GND Pin=C5-2
+Removed Pin From Net: NetName=GND Pin=C8-1
+Removed Pin From Net: NetName=3V3 Pin=C8-2
+Removed Pin From Net: NetName=GND Pin=C9-1
+Removed Pin From Net: NetName=MCU_OSC_IN Pin=C9-2
+Removed Pin From Net: NetName=GND Pin=C10-1
+Removed Pin From Net: NetName=MCU_OSC_OUT Pin=C10-2
+Removed Pin From Net: NetName=GND Pin=R2-1
+Removed Pin From Net: NetName=MCU_OSC_OUT Pin=Y1-1
+Removed Pin From Net: NetName=MCU_OSC_IN Pin=Y1-2
+Removed Member From Class: ClassName=Sheet2 Member=Y1
+Change Component Footprint: Designator=C1 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C2 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C3 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C4 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C6 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C7 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C9 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C10 Old Footprint=CAP_0402 New Footprint=CAP_0805
+Change Component Footprint: Designator=C8 Old Footprint=CAP_0805 New Footprint=CAP_0402
+Change Component Footprint: Designator=1 Old Footprint=FB_0402 New Footprint=FB_0805
+Change Component Footprint: Designator=C5 Old Footprint=FP-C0603C225K4PACTU-MFG New Footprint=CAP_0805
+Change Component Footprint: Designator=R1 Old Footprint=RES_0402 New Footprint=RES_0805
+Change Component Footprint: Designator=R2 Old Footprint=RES_0402 New Footprint=RES_0805
+Change Component Comment : Designator=C5 Old Comment=2.2uF New Comment=C0805
+Change Component Comment : Designator=C1 Old Comment=C0402 New Comment=C0805
+Change Component Comment : Designator=C2 Old Comment=C0402 New Comment=C0805
+Change Component Comment : Designator=C3 Old Comment=C0402 New Comment=C0805
+Change Component Comment : Designator=C4 Old Comment=C0402 New Comment=C0805
+Change Component Comment : Designator=C6 Old Comment=C0402 New Comment=C0805
+Change Component Comment : Designator=C7 Old Comment=C0402 New Comment=C0805
+Change Component Comment : Designator=C9 Old Comment=C0402 New Comment=C0805
+Change Component Comment : Designator=C10 Old Comment=C0402 New Comment=C0805
+Change Component Comment : Designator=1 Old Comment=FB0402 New Comment=FB0805
+Change Component Comment : Designator=R1 Old Comment=R0402 New Comment=R0805
+Change Component Comment : Designator=R2 Old Comment=R0402 New Comment=R0805
+Change Managed Component Library Link : Designator=C5 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID= Old ItemGUID=6B10DC6B-F46C-402B-9608-E0E1781B1F8A New ItemGUID= Old RevisionGUID=4191140C-C39F-4EAA-94E4-E80D390119E1 New RevisionGUID=
+Change component parameters: Designator = "C5" ("C5"); Footprint = "FP-C0603C225K4PACTU-MFG"; UniqueID = "\HGLOPKEG" ("\HGLOPKEG")
+Change component parameters (AddParameter): Name = "Dielectric"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Distributor Link"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part Number"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Rating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R15(RES_0805)
+Add component (AddParameter): Name = "Distributor Link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=Y(XTAL_ECS-80-18-4XDN)
+Add component (AddParameter): Name = "Digi-Key_Part_Number"; Value = "X1115-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Digi-Key_Purchase_URL"; Value = "https://www.digikey.in/product-detail/en/ecs-inc/ECS-80-18-4XDN/X1115-ND/827606?utm_source=snapeda&utm_medium=aggregator&utm_campaign=symbol"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "ECS Inc."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ECS-80-18-4XDN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "HC-49/US ECS International"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ECS-80-18-4XDN/ECS%20Inc./view-part/49558/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=3V3 Pin=C5-2
+Added Pin To Net: NetName=3V3 Pin=C8-1
+Added Pin To Net: NetName=GND Pin=C8-2
+Added Pin To Net: NetName=MCU_OSC_IN Pin=C9-1
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C10-2
+Added Pin To Net: NetName=GND Pin=R2-2
+Added Pin To Net: NetName=MCU_OSC_OUT Pin=R15-1
+Added Pin To Net: NetName=MCU_OSC_IN Pin=Y-2
+Added Pin To Net: NetName=NetC10_1 Pin=C10-1
+Added Pin To Net: NetName=NetC10_1 Pin=R15-2
+Added Pin To Net: NetName=NetC10_1 Pin=Y-1
+Added Net: Name=NetC10_1
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=NetR2_1 Pin=U1-44
+Added Net: Name=NetR2_1
+Added Member To Class: ClassName=Sheet2 Member=Component R15 1.2K
+Added Member To Class: ClassName=Sheet2 Member=Component Y ECS-80-18-4XDN

@@ -1,0 +1,19 @@
+Add Component: Footprint Not Found AMPHENOL_66506-066LF
+Added Component: Designator=J9(FP-95501-2641-MFG)
+Added Component: Designator=J10(FP-95501-2641-MFG)
+Added Component: Designator=Y1(FP-ABM7-MFG)
+Add Pin To Net: Unknown Pin: Pin J4-01
+Add Pin To Net: Unknown Pin: Pin J4-02
+Add Pin To Net: Unknown Pin: Pin J4-04
+Add Pin To Net: Unknown Pin: Pin J4-06
+Add Pin To Net: Unknown Pin: Pin J4-07
+Add Pin To Net: Unknown Pin: Pin J9-1
+Add Pin To Net: Unknown Pin: Pin J9-2
+Add Pin To Net: Unknown Pin: Pin J9-3
+Add Pin To Net: Unknown Pin: Pin J9-4
+Add Pin To Net: Unknown Pin: Pin Y1-1
+Add Pin To Net: Unknown Pin: Pin Y1-2
+Add Class Member: Failed to add class member : Component J4 66506-066LF
+Add Class Member: Failed to add class member : Component J9 95501-2641
+Add Class Member: Failed to add class member : Component J10 95501-2641
+Add Class Member: Failed to add class member : Component Y1 ABM7-16.000MHZ-D2Y-T

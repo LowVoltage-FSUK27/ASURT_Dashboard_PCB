@@ -1,0 +1,2 @@
+Remove Pin=P2-1 From Net=MCU_SWCLK
+Change Pin Designator/Name:  Old Designator=P2-4 Old Name=4 New Designator =1 New Name=1

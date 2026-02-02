@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=+5U Pin=C8-1
+Removed Pin From Net: NetName=+5U Pin=P2-1
+Added Pin To Net: NetName=3V3 Pin=C8-1
+Added Pin To Net: NetName=3V3 Pin=P2-1
+Add Class Member: Failed to add class member : Component * Dual RJ11

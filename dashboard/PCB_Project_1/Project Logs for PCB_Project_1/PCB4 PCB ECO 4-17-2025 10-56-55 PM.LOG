@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=+5U Pin=C8-1
+Removed Pin From Net: NetName=+5U Pin=P2-1
+Removed Pin From Net: NetName=+5 Pin=P4-4
+Change Component Description : Designator=R1 Old Description=Resistor SMD 0805 New Description=10k
+Added Pin To Net: NetName=3V3 Pin=C8-1
+Added Pin To Net: NetName=3V3 Pin=P2-1
+Added Pin To Net: NetName=3V3 Pin=P4-4
